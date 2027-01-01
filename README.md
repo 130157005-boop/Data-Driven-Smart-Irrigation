@@ -88,6 +88,9 @@ The dataset follows a clear resistance threshold. Perfect test accuracy does not
 ## Dataset Source
 https://data.mendeley.com/datasets/krsjvfvbsk/1
 
+## Google Colab notebook
+https://colab.research.google.com/drive/1a_5udmUJQyywmFEKVq6vHcYOzyvzjzUZ?authuser=1
+
 ## How to Run
 1. Open the notebook in Google Colab.
 2. Download and upload the dataset.
